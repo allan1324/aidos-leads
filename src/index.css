@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;900&family=Space+Grotesk:wght@500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-50: #F2F2F0;
+  --color-brand-100: #E4E3E0;
+  --color-brand-500: #141414;
+  --color-brand-600: #141414;
+  --color-brand-900: #141414;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#E4E3E0] text-[#141414] antialiased selection:bg-[#141414] selection:text-white;
+  }
+}
+
+

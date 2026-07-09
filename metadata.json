@@ -1,0 +1,6 @@
+{
+  "name": "AIDOS Lead Finder",
+  "description": "A lead research and qualification tool built exclusively for AIDOS Creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
